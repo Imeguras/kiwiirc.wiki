@@ -1,5 +1,5 @@
 ## Installation
-Installing Kiwi IRC is a case of downloading the correct package for your system and installing using your usual install methods. You can find the latest installers [here](https://kiwiirc.com/downloads/).
+Installing Kiwi IRC is a case of downloading the correct package for your system and installing using your usual install methods. You can find the latest installers [here](https://github.com/kiwiirc/kiwiirc/releases/latest).
 
 ## Configuring
 Once installed, you will find the configuration files in /etc/kiwiirc/ that you can edit to set the IRC network and other settings.
