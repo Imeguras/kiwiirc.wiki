@@ -109,7 +109,7 @@ Available options:
 E.g. `”sidebarDefault”: "nicklist"`
 
 === aliases
-Aliases allow you to create custom IRC commands that alias another or chain multiple together with pre-set variables. (TODO: link to dedicated page on aliases)
+Aliases allow you to create custom IRC commands that alias another or chain multiple together with pre-set variables. For a more detailed explanation check the Aliases section.
 
 E.g. `”aliases”: “/p /part $1”`
 
